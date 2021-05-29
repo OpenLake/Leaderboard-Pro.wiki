@@ -6,6 +6,7 @@
  - Provide appropriate labels to the PR. If a generic label is not present, ask your mentor/reviewer to create one if need be.
  - Add any additional labels to the PR like a bug, improvement etc.
 ## Contents of the PR
+ - Follow the [PR template](https://github.com/OpenLake/Leaderboard-Pro/blob/main/.github/pull_request_template.md).
  - Include the purpose of the Pull Request.
  - Remember that anyone could be reading this Pull Request, so the content and tone may inform people who are not participating, now or later.
  - Be explicit about what feedback you want, if any: a quick pair of 👀 on the code, discussion on the technical approach, critique on design.
